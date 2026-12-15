@@ -25,20 +25,12 @@
 
 # Why Im Building This?
 
-I'm building this project because I want a steering wheel, but they're expensive and you can actually make better than the ones on the market for cheaper (I mean, I guess?). and at the same time this project will teach you (and me) a lot.
+I'm building this project because I want a steering wheel, but they're expensive and you can actually make better than the ones on the market for cheaper (I mean, I guess?). and at the same time this project will teach me a lot.
 and you might be wondering why I didn't use a 3D printer or buy new materials to make a case;
 
 this drawer is useless. Why wouldn't I use it? (and stronger than 3D printed cases)
 
 # 3D Part Guide
-
-### Desk clamp
-
-In the 76th layer, there is a stop. In this layer, you need to insert the M12 hex nut into this place:
-<img width="856" height="465" alt="image" src="https://github.com/user-attachments/assets/dea53b1a-8956-484b-ac72-fca09810fd0a" />
-
-Then resume printing.
-
 
 ### Thumb Screw Knob
 
