@@ -30,8 +30,6 @@ and you might be wondering why I didn't use a 3D printer or buy new materials to
 this drawer is useless. Why wouldn't I use it? (and stronger than 3D printed cases)
 
 
-*There is nothing special about the other parts, but you need to use the 3MF file that I uploaded to GitHub because the settings for each part are different.*
-
 # Build Guide
 
 You can figure out how to build this project by reviewing the fullbuild model.
